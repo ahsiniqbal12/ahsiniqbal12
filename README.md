@@ -13,6 +13,7 @@ A RAG-based customer support chatbot with FastAPI and Qdrant.
 
 ## Publications
 Five peer-reviewed papers, including work in Q1 journals.
+[Google Scholar](https://scholar.google.com/citations?user=ywG9MG8AAAAJ)
 
 ## Contact
 [LinkedIn](https://linkedin.com/in/malikahsin)
