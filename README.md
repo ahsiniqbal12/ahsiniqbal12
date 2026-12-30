@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Malik Ahsin Iqbal
 
-<!--
-**ahsiniqbal12/ahsiniqbal12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Machine Learning Engineer with an MPhil in Mathematics
+(ASSMS, GC University Lahore).
 
-Here are some ideas to get you started:
+## What I work on
+- Physics-informed neural networks for ODEs and PDEs
+- Custom activation functions for structural vibration problems
+- Graph neural networks for molecular property prediction
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently building
+A RAG-based customer support chatbot with FastAPI and Qdrant.
+
+## Publications
+Five peer-reviewed papers, including work in Q1 journals.
+
+## Contact
+[LinkedIn](https://linkedin.com/in/malikahsin)
